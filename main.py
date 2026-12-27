@@ -1,13 +1,15 @@
-"""Write the one-line entry to entry.txt."""
+"""Late-reply excuse, one line, at most 160 characters, no links/handles."""
 
 from pathlib import Path
 
 LINE = (
-    "sorry, saw this at 9, replied in my head, "
-    "then lived the whole day on the strength of that imaginary text"
+    "sorry — saw this at 9, replied in my head, "
+    "then lived the whole day on the strength of that imaginary text."
 )
 
+assert LINE == LINE.strip()
 assert "\n" not in LINE
+assert "http" not in LINE and "@" not in LINE
 assert len(LINE) <= 160, len(LINE)
 
 
